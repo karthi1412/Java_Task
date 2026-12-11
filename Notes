@@ -49,7 +49,6 @@ Set	- HashSet, TreeSet, LinkedHashSet	Collection of unique elements
 Map - HashMap, TreeMap, LinkedHashMap	Stores key-value pairs with unique keys
 
 
-
 A method is a block of code which only runs when it is called.
 You can pass data, known as parameters, into a method.
 Methods are used to perform certain actions, and they are also known as functions.
@@ -153,3 +152,4 @@ catch - interruptedException e
 Option having Creating Multiple thread
 
 Mysql connector/j
+
